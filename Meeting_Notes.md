@@ -26,3 +26,17 @@ Will postpone until next meeting so Kursten can be here for it
 ### Feedback on Deliverable 0:
 go team!
 Everyone seems overall happy with the team process so far :)
+
+# Feb 28 -Meeting Notes:
+### Absence Policy:
+- Notify in Advance: If you know you won’t be able to attend a meeting, please inform the group ahead of time. This allows team members to update you on what was discussed.
+- Stay Engaged: If you miss a meeting, proactively ask questions and seek updates. The project manager may also provide a summary during your one-on-one meeting.
+- Accountability: Missing more than one meeting without a valid reason may result in your team members holding you accountable.
+
+### Schedule:
+- We have two scheduled meetings: one on Monday at 6:15 to review and work on the submission, and another on Wednesday at 6:15.
+
+### What we have done :
+- The remaining issues have been assigned to all team members.
+- We have also reviewed the style guide document that will help us have a consistent work throughout the project
+- We have reviewed the backlog templates
