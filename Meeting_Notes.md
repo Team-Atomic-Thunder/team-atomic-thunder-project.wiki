@@ -40,3 +40,18 @@ Everyone seems overall happy with the team process so far :)
 - The remaining issues have been assigned to all team members.
 - We have also reviewed the style guide document that will help us have a consistent work throughout the project
 - We have reviewed the backlog templates
+
+# March 3 - Meeting Notes:
+Attendees: Zo, Liv, Meghann, Siaka, Kursten
+
+### Schedule:
+* We will meet again Wednesday at 6:15 to go over deliverable 1 and assign quality check issues
+
+### Check in on deliverable 1 progress
+* everyone is nearly making good progress with their assigned issues
+* we went over the quality checking document
+
+### Collaborative work session for the rest of meeting
+* next meeting fill out sprint 1 review
+
+
