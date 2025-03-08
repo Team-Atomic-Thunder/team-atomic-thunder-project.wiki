@@ -57,11 +57,11 @@ Attendees: Zo, Liv, Meghann, Siaka, Kursten
 # March 7 - Meeting Notes:
 attendees: Liv, Zo, Siaka, Kursten, Meghann
 
-###Sprint 2 Kickoff
+### Sprint 2 Kickoff
 * made github issues for all parts of deliverable 2
 * assigned story points to all issues
 * assigned team members to all issues
-###Reminders
+### Reminders
 * finish your sprint 1 peer review
 * meeting with Troy during our regular time on Monday
 
