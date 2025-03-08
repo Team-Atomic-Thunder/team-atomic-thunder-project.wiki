@@ -54,6 +54,31 @@ Attendees: Zo, Liv, Meghann, Siaka, Kursten
 ### Collaborative work session for the rest of meeting
 * next meeting fill out sprint 1 review
 
+#Mar 5 -Meeting Notes
+
+##Areas for Improvement:
+###Delegation:
+-Consider the time required for each task before delegating.
+-Ensure each story is assigned before delegation.
+
+###Commitment:
+-Aim to complete all tasks at least 2 days in advance.
+
+##Deliverables and Process:
+###Deliverable 2:
+-Due on the 14th.
+-Issues have been created for Deliverable 2.
+
+###Documentation Updates:
+*When updating a document, ensure it is in DOCX format.
+*Download the file locally, commit it to the documentation branch, then push the changes.
+
+###Additional Notes:
+The sprint review has been completed.
+
+###Objective:
+ *Complete the backlog (both sprint and product).
+
 # March 7 - Meeting Notes:
 attendees: Liv, Zo, Siaka, Kursten, Meghann
 
