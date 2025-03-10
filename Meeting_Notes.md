@@ -90,3 +90,24 @@ attendees: Liv, Zo, Siaka, Kursten, Meghann
 * finish your sprint 1 peer review
 * meeting with Troy during our regular time on Monday
 
+# March 10 - Meeting Notes:
+attendees: Meghann, Liv, Zo
+
+### Check in Meeting with Troy
+
+### Feedback from deliverable 1:
+* readme should be updated so anyone can run it from those instructions - this should be in the root folder not the src directory for align app
+* update product backlog to have all user stories - Zo will do this
+* update sprint backlog - Zo will do this
+* Meghann made tasks for quality checks for every task
+* kanban feedback was a mistake by Troy, he missed the closed issues. He said he will update this grade when he does the review
+
+### We went through and updated github issues with new info from the deliverable 2 submit link [here](https://courses.maine.edu/d2l/lms/dropbox/user/folder_submit_files.d2l?db=648670&grpid=404748&isprv=0&bp=0&ou=392881)
+
+
+### Reminders:
+* if you are the last one to update a document make sure to upload the file to github
+* look at the submit link for deliverable 2 has much more information than the overview document
+* lets all try to make pushes to the github for this deliverable so we don’t lose points
+
+
