@@ -114,8 +114,8 @@ attendees: Meghann, Liv, Zo
 # March 12 - Meeting Notes:
 Attendes: Zo, Kursten, Siaka, and Liv
 
-###Assigned Issues in GitHub
-###Discussed completion deadlines
+*Assigned Issues in GitHub
+*Discussed completion deadlines
         -Work at your own pace during spring break and update the team as you progress.
         -All documentation due Mar 21st
         -Quality check due Mar 24th
