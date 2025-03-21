@@ -122,7 +122,9 @@ Attendes: Zo, Kursten, Siaka, and Liv
         -Final remarks/progress Mar 25th
 
 
-# March 21- Meeting notes 
+# March 21 - Meeting notes:
+
+Attendee: Zo, Kursten, Liv, Siaka 
 
 - Check in on Meghan to ensure she’s doing okay.
 - New issues have been created—feel free to assign yourself one for quality check.
