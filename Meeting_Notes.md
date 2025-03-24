@@ -132,3 +132,22 @@ Attendee: Zo, Kursten, Liv, Siaka
 - Development quality check is scheduled for Wednesday.
 - Optional work session on Sunday from 3–7 PM for those who want to join.
 
+# March 24 - Meeting notes:
+Attendees: Liv, Zo, Siaka, Meghann
+
+### Progress check in
+- Liv is working on implementing the calendar page, posted a development to-do in the discord
+- Meghann is working on SRS and architecture, will work more on looking into firebase to add users.
+- Siaka is finished with use case diagrams, plans to get started with development. He will start looking into the PDF parser functionality
+### Assign quality checks:
+- everyone should assign themselves to quality check 2 issues
+### UI elements:
+- We want to change some colors in the app to match the style guide.
+- Text alignment and spacing on menu items can be optimized.
+### Making changes to the code:
+- Make branches and when you want to merge to main, make a pull request and send a notice to the github so someone can volunteer to review the code.
+- If you review a PR, don’t push it through once approved. Let the person who opened the PR push it once approved
+- Remove the README file that is in the align app directory, update the README that is in the team-atomic-thunder directory to include all startup instructions and any dependencies that may be added.
+### Reminder - All issues for this deliverable should be done by midnight 3/25 so there is time for quality checks.
+### Let’s plan on meeting Wednesday 3/26 at 6:15 to finish up deliverable 2
+
