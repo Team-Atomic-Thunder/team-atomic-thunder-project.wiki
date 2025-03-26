@@ -151,3 +151,20 @@ Attendees: Liv, Zo, Siaka, Meghann
 ### Reminder - All issues for this deliverable should be done by midnight 3/25 so there is time for quality checks.
 ### Let’s plan on meeting Wednesday 3/26 at 6:15 to finish up deliverable 2
 
+
+# March 26 - Meeting Notes:
+Attendees: Zo, Kursten, Liv, Meghann, and Siaka
+
+### Progress Check-In:
+-Updated the team of final changes and progress on quality checks
+-Discussed development progress
+-Ensured all quality checks for deliverable 2 are assigned 
+### Sprint Review:
+-Completed it during meeting
+### Reminder:
+-Submitting deliverable 2 tomorrow evening, have all quality checks done prior to submission
+-Complete peer reviews by 5pm this Friday, March 28th
+-Next Meeting: Monday, March 31st @6:15pm
+### We are A-MAZE-ING :)
+
+
