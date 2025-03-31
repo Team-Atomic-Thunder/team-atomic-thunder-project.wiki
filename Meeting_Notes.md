@@ -167,4 +167,14 @@ Attendees: Zo, Kursten, Liv, Meghann, and Siaka
 - Next Meeting: Monday, March 31st @6:15pm
 ### We are A-MAZE-ING :)
 
+# March 31 - Meeting Notes:
+Attendees: Kursten, Meghann, and Siaka
+
+### Creation of Issues:
+- Added issues + labels for deliverable 3
+### Reminder:
+- Complete peer review from deliverable 2
+- Next meeting is Wednesday, April 2nd @6:15pm
+
+
 
