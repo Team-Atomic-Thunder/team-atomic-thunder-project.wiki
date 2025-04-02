@@ -176,5 +176,14 @@ Attendees: Kursten, Meghann, and Siaka
 - Complete peer review from deliverable 2
 - Next meeting is Wednesday, April 2nd @6:15pm
 
+# April 2 - Meeting Notes:
+Atendees: Meghann, Kursten, Zo, Siaka, and Liv
+
+### Deliverable 3 Planning
+- Make Quality Check subissues with all GitHub issues
+- Siaka working on syllabus upload functionality
+- Discussed preparations for "Troy's Nefarious Commit"
+### Reminder:
+- Troy meeting next week
 
 
