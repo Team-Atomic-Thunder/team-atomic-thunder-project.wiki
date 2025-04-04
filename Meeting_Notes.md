@@ -177,7 +177,7 @@ Attendees: Kursten, Meghann, and Siaka
 - Next meeting is Wednesday, April 2nd @6:15pm
 
 # April 2 - Meeting Notes:
-Atendees: Meghann, Kursten, Zo, Siaka, and Liv
+Attendees: Meghann, Kursten, Zo, Siaka, and Liv
 
 ### Deliverable 3 Planning
 - Make Quality Check subissues with all GitHub issues
@@ -186,4 +186,12 @@ Atendees: Meghann, Kursten, Zo, Siaka, and Liv
 ### Reminder:
 - Troy meeting next week
 
+
+# April 4 - Meeting Notes:
+Attendees: TROY, Zo, Kursten, Liv, Maghann, and Siaka
+
+### Progress Check-In:
+- Collaborative work session during Monday's meeting
+- Siaka updated the website via the tabs, upload (saved to directly), edited pages
+- Automated testing: login/sign-in, upload/delete file, logout
 
