@@ -195,3 +195,22 @@ Attendees: TROY, Zo, Kursten, Liv, Maghann, and Siaka
 - Siaka updated the website via the tabs, upload (saved to directly), edited pages
 - Automated testing: login/sign-in, upload/delete file, logout
 
+# April 14 - Meeting Notes:
+Attendees: Meghann, Siaka, Liv, Zo
+
+
+- made issues on github for Deliverable 4 tasks in the project description
+  - we will make more detailed issues when the grading rubric is available
+- went through tasks for Deliverable 3 to make sure finished tasks are marked done
+- Plans for functionality in deliverable 4:
+  - get database to work
+  - speak to Troy about other options for databases because Firebase doesn’t offer free storage
+    - Siaka did some research and Neon might work
+  - refine PDF parser
+  - export to calendar - maybe drop this functionality if we don’t have time
+- went through sprint backlog to track who did what in previous sprints
+- Reminders
+  - do peer review for deliverable 3
+  - make github issues for everything you are working on so we can track who is doing what
+
+
