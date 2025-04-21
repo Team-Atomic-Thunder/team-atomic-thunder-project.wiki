@@ -223,7 +223,6 @@ Attendees: Liv, Zo, Siaka
   - Siaka and Megahann are teamed up to work on firebase stuff, 
   - Liv and Zo will work on export to .ics file, 
   - Zo and Kursten will work on UI changes
-
-### Everyone please assign yourself at least 3 documentation tasks as well
+- Everyone please assign yourself at least 3 documentation tasks as well
 
 
