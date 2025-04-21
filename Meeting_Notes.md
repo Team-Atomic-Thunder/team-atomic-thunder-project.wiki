@@ -213,4 +213,17 @@ Attendees: Meghann, Siaka, Liv, Zo
   - do peer review for deliverable 3
   - make github issues for everything you are working on so we can track who is doing what
 
+# April 21 - Meeting Notes:
+Attendees: Liv, Zo, Siaka 
+
+- Went over deliverable 2 feedback
+- Zo has made github issues for all changes needed
+- Deliverable 3 feedback has been sent to Zo but not released to all of us yet - Zo made a google doc in the shared drive with it
+- Assigned dev tasks 
+  - Siaka and Megahann are teamed up to work on firebase stuff, 
+  - Liv and Zo will work on export to .ics file, 
+  - Zo and Kursten will work on UI changes
+
+### Everyone please assign yourself at least 3 documentation tasks as well
+
 
