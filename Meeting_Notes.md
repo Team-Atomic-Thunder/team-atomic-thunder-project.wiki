@@ -220,7 +220,7 @@ Attendees: Liv, Zo, Siaka
 - Zo has made github issues for all changes needed
 - Deliverable 3 feedback has been sent to Zo but not released to all of us yet - Zo made a google doc in the shared drive with it
 - Assigned dev tasks 
-  - Siaka and Megahann are teamed up to work on firebase stuff, 
+  - Siaka and Meghann are teamed up to work on firebase stuff, 
   - Liv and Zo will work on export to .ics file, 
   - Zo and Kursten will work on UI changes
 - Everyone please assign yourself at least 3 documentation tasks as well
