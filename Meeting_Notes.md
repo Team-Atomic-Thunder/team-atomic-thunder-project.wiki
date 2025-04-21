@@ -211,9 +211,11 @@ Attendees: Meghann, Siaka, Liv, Zo
 - went through sprint backlog to track who did what in previous sprints
 - Reminders
   - do peer review for deliverable 3
-  - make github issues for everything you are working on so we can track who is doing what
+  - make github issues for everything you are working on so we can track who is doing what.
 
-#Note – April 18, 2025
+
+
+# April 18 - Meeting Notes:
 
 Attendees: Siaka, Meghann, Liv, Zo 
 - Deliverable 4 Review
