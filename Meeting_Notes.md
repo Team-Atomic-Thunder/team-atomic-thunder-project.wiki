@@ -213,6 +213,30 @@ Attendees: Meghann, Siaka, Liv, Zo
   - do peer review for deliverable 3
   - make github issues for everything you are working on so we can track who is doing what
 
+#Note – April 18, 2025
+
+Attendees: Siaka, Meghann, Liv, Zo 
+- Deliverable 4 Review
+Completed a full review of Deliverable 4 (Rebruc); multiple new components have been added and preliminary integration tests have passed.
+
+
+- Feature Scope & Progress
+We plan to finish two new major features this sprint, each backed by at least three automated tests
+
+
+- Documentation & Submission
+All deliverable artifacts (Product Backlog, Sprint Backlog, SRS, Architecture Design, Use Case Models, Class Diagrams, Technical Design, Sprint Review, TDD Evidence, etc.) must be submitted as Google Docs shared with troy.schotter@maine.edu (editor access) and all group members.
+
+
+- Continuous Integration
+Ensure our GitHub Actions workflow runs all tests on every push or pull request to main
+
+
+- Meeting with Troy
+Scheduled for Monday, April 21. 
+
+
+
 # April 21 - Meeting Notes:
 Attendees: Liv, Zo, Siaka 
 
