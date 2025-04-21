@@ -233,6 +233,9 @@ All deliverable artifacts (Product Backlog, Sprint Backlog, SRS, Architecture De
 - Continuous Integration
 Ensure our GitHub Actions workflow runs all tests on every push or pull request to main
 
+- Development
+Split development work among everybody 
+
 
 - Meeting with Troy
 Scheduled for Monday, April 21. 
