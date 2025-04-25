@@ -255,3 +255,14 @@ Attendees: Liv, Zo, Siaka
 - Everyone please assign yourself at least 3 documentation tasks as well
 
 
+# April 25 - Meeting Notes:
+Attendees: Liv, Zo, Siaka, & Kursten
+
+- Progress update from everyone
+- Zo and Kursten are meeting to work on UI changes Apr 26th @5:30/6ish
+- Zo and Liv are meeting to work Apr 26th @4ish
+- Meghann and Liv are working on the tests
+- Liv and Zo are in development of the exporting .ics files
+- Zo and Kursten discussed the changes that need to happen to the video
+
+
